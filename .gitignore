@@ -33,8 +33,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 
-# temporary / scratch files
-scratch_orveli.html
-inspect_search.js
+# local overrides & logs
 /.local-cms/
 

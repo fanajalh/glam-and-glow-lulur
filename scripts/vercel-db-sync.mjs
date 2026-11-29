@@ -27,6 +27,15 @@ function loadLocalEnvFallback() {
   }
 }
 
+function isPlaceholderDatabaseUrl(urlString) {
+  const upper = urlString.toUpperCase();
+  return (
+    upper.includes("USER:PASSWORD@") ||
+    upper.includes("HOST-POOLER.REGION") ||
+    upper.includes("HOST.REGION")
+  );
+}
+
 function isLocalDatabaseUrl(urlString) {
   try {
     const parsed = new URL(urlString);
@@ -73,9 +82,9 @@ async function main() {
     process.env.POSTGRES_URL ||
     directUrl;
 
-  if (!directUrl) {
+  if (!directUrl || isPlaceholderDatabaseUrl(directUrl)) {
     console.log(
-      "[vercel-db-sync] DATABASE_URL belum diatur — skip prisma db push & seed."
+      "[vercel-db-sync] DATABASE_URL belum diatur atau masih placeholder — skip prisma db push & seed."
     );
     return;
   }
