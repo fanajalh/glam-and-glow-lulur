@@ -383,7 +383,7 @@ export default function OrderForm({
                   required
                   value={cityOrDistrict}
                   onChange={(e) => setCityOrDistrict(e.target.value)}
-                  placeholder="Contoh: Makassar / Kec. Panakkukang"
+                  placeholder="Contoh: Purwokerto / Kec. Purwokerto Timur"
                   className="w-full h-[50px] px-4 rounded-[14px] bg-white/[0.05] border border-white/[0.08] text-[#FBF1F2] placeholder-[#FBF1F2]/35 font-inter text-[14px] focus:outline-none focus:border-[#E7B6B4] focus:bg-white/[0.08] transition-all"
                 />
               </div>

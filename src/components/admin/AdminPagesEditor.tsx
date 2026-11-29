@@ -995,7 +995,7 @@ export default function AdminPagesEditor({
                   }
                 />
                 <TextField
-                  label="Paket Kurir Lokal Makassar (Rp)"
+                  label="Paket Kurir Lokal Purwokerto (Rp)"
                   type="number"
                   value={draft.payment.shippingFeeLocal}
                   onChange={(v) =>

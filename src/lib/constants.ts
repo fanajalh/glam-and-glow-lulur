@@ -184,9 +184,9 @@ export const SHIPPING_OPTIONS = [
     description: "Pengiriman hemat & cepat antarpulau",
   },
   {
-    value: "Kurir Lokal Makassar (Same Day)",
-    label: "Kurir Lokal Makassar (Same Day)",
-    description: "Tiba di hari yang sama area Makassar",
+    value: "Kurir Lokal Purwokerto (Same Day)",
+    label: "Kurir Lokal Purwokerto (Same Day)",
+    description: "Tiba di hari yang sama area Purwokerto",
   },
   {
     value: "Ambil di Stand PLB",
@@ -207,8 +207,8 @@ export const PAYMENT_OPTIONS = [
     description: "Kirim ke nomor GoPay, DANA, atau OVO resmi tanpa scan QR",
   },
   {
-    value: "COD / Bayar di Tempat (Area Makassar)",
-    label: "COD / Bayar di Tempat (Area Makassar)",
+    value: "COD / Bayar di Tempat (Area Purwokerto)",
+    label: "COD / Bayar di Tempat (Area Purwokerto)",
     description: "Bayar tunai harga paket + biaya layanan COD saat diterima",
   },
 ];
@@ -274,7 +274,11 @@ export function getEstimatedPackageFee(
 ): number {
   const m = (shippingMethod || "").toLowerCase();
   if (m.includes("stand")) return rates?.shippingFeeStand ?? 0;
-  if (m.includes("makassar") || m.includes("same day")) {
+  if (
+    m.includes("purwokerto") ||
+    m.includes("makassar") ||
+    m.includes("same day")
+  ) {
     return rates?.shippingFeeLocal ?? 10000;
   }
   return rates?.shippingFeeRegular ?? 15000;

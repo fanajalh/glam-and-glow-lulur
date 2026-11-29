@@ -151,8 +151,8 @@ export const DEFAULT_SITE_CONTENT: SiteContentConfig = {
     instagramHandle: PRODUCT_INFO.instagram,
     instagramUrl: PRODUCT_INFO.instagramUrl,
     email: PRODUCT_INFO.email,
-    locationName: "4 Saudara Kuki Sukses",
-    locationCity: "Makassar, Sulawesi Selatan",
+    locationName: "Purwokerto, Jawa Tengah",
+    locationCity: "Dibuat oleh Kelompok 6 PLB XII PPLG 1 berkolaborasi dengan TF 2",
     footerNote: "Layanan Pelanggan & Pemesanan Resmi",
     benefitsDisclaimer: BENEFITS_DISCLAIMER,
   },
@@ -248,7 +248,7 @@ export const DEFAULT_SITE_CONTENT: SiteContentConfig = {
     fundTitleLine1: "Program Petani",
     fundTitleLine2: "Rempah Lokal",
     fundSubtitle:
-      "Sebagian keuntungan disalurkan langsung untuk petani rempah lokal Sulawesi Selatan.",
+      "Sebagian keuntungan disalurkan langsung untuk petani rempah lokal Indonesia.",
     fundCtaText: "Pesan Sekarang",
   },
   tentangKami: {
@@ -261,7 +261,7 @@ export const DEFAULT_SITE_CONTENT: SiteContentConfig = {
     originPara1:
       "Glam & Glow Lulur Badda Lotong merupakan produk lulur berbahan alami yang dirancang untuk membantu membersihkan permukaan kulit dan merawat kelembutan kulit. Perpaduan bahan-bahannya menghadirkan konsep perawatan kulit yang sederhana dan praktis.",
     originPara2:
-      "Dipelopori oleh @4saudarakukisuksesemua27 di Makassar, racikan ini memadukan 5 bahan alami pilihan: beras ketan putih, daun pandan, jeruk nipis, kunyit, dan cengkeh dalam kemasan pot 400 gram.",
+      "Dikembangkan di Purwokerto oleh Kelompok 6 PLB XII PPLG 1 berkolaborasi dengan TF 2 (@4saudarakukisuksesemua27), racikan ini memadukan 5 bahan alami pilihan: beras ketan putih, daun pandan, jeruk nipis, kunyit, dan cengkeh dalam kemasan pot 400 gram.",
     stat1Value: "5",
     stat1Label: "Komposisi Alami",
     stat2Value: "400g",

@@ -169,7 +169,7 @@ export default function ReceiptView({
               GLAM &amp; GLOW
             </h1>
             <p className="font-inter text-[12px] text-[#2B1B1D]/60">
-              Lulur Rempah Tradisional Bugis • Makassar, Sulawesi Selatan
+              Purwokerto • Dibuat oleh Kelompok 6 PLB XII PPLG 1 × TF 2
             </p>
           </div>
 
